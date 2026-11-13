@@ -92,13 +92,18 @@
   "otherRepos": [
     {
       "id": "R_kgDOVrXioA",
-      "name": "nightvision",
+      "name": "NightVision",
       "description": null,
-      "url": "https://github.com/HmbleCreator/nightvision",
+      "url": "https://github.com/HmbleCreator/NightVision",
       "homepageUrl": null,
       "isFork": false,
       "isPrivate": false,
-      "languages": []
+      "languages": [
+        "CMake",
+        "Rust",
+        "C",
+        "Python"
+      ]
     },
     {
       "id": "R_kgDOOFhSig",
