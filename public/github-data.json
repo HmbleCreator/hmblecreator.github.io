@@ -93,9 +93,9 @@
     {
       "id": "R_kgDOVrXioA",
       "name": "NightVision",
-      "description": null,
+      "description": "This was a rigorous attempt to process the images on low compute and edge devices of dark/no light conditions as seen in expensive night vision techs for a fraction of cost, the opposite was also explored (the highly exposed images) and the results are mentioned inn the readme",
       "url": "https://github.com/HmbleCreator/NightVision",
-      "homepageUrl": null,
+      "homepageUrl": "",
       "isFork": false,
       "isPrivate": false,
       "languages": [
