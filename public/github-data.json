@@ -159,32 +159,6 @@
       ]
     },
     {
-      "id": "R_kgDOSvFISw",
-      "name": "Anviksha",
-      "description": null,
-      "url": "https://github.com/HmbleCreator/Anviksha",
-      "homepageUrl": null,
-      "isFork": false,
-      "isPrivate": false,
-      "languages": [
-        "Python"
-      ]
-    },
-    {
-      "id": "R_kgDOSfKX3g",
-      "name": "EtharaAI",
-      "description": "Team Task management for project teams. create projects, manage project teams, assign tasks, update status, and track dashboard progress with Admin/Member role-based access.",
-      "url": "https://github.com/HmbleCreator/EtharaAI",
-      "homepageUrl": "https://etharaai-production-711d.up.railway.app/",
-      "isFork": false,
-      "isPrivate": false,
-      "languages": [
-        "JavaScript",
-        "HTML",
-        "CSS"
-      ]
-    },
-    {
       "id": "R_kgDOLFHKHA",
       "name": "HmbleCreator",
       "description": "GitHub profile Config files.",
@@ -205,63 +179,6 @@
       "languages": [
         "Python",
         "Jupyter Notebook",
-        "HTML"
-      ]
-    },
-    {
-      "id": "R_kgDOROzXzg",
-      "name": "Prometheus",
-      "description": "A meta-research orchestration system that assembles world-class AI scientist teams on-demand to solve any given problem, from fundamental physics to advanced engineering challenges—compressing centuries of research into feasible timeframes.",
-      "url": "https://github.com/HmbleCreator/Prometheus",
-      "homepageUrl": null,
-      "isFork": false,
-      "isPrivate": false,
-      "languages": [
-        "Dockerfile",
-        "Makefile",
-        "Python",
-        "JavaScript",
-        "HTML"
-      ]
-    },
-    {
-      "id": "R_kgDOPds5CA",
-      "name": "solar-fault-detection-simulator",
-      "description": "A physics-informed Neural Network for solar panel fault detection system that blends traditional PV physics with neural network-inspired logic to monitor and diagnose solar panel health in real-time.",
-      "url": "https://github.com/HmbleCreator/solar-fault-detection-simulator",
-      "homepageUrl": "",
-      "isFork": false,
-      "isPrivate": false,
-      "languages": [
-        "Python"
-      ]
-    },
-    {
-      "id": "R_kgDOP4T7Ng",
-      "name": "SMART_TASK_MANAGER",
-      "description": "interactive task management application with progress tracking, analytics, and smart features—built during the Edunet internship to demonstrate full-stack proficiency and deployment strategy.",
-      "url": "https://github.com/HmbleCreator/SMART_TASK_MANAGER",
-      "homepageUrl": "https://smart-task-manager-iota.vercel.app",
-      "isFork": false,
-      "isPrivate": false,
-      "languages": [
-        "CSS",
-        "TypeScript",
-        "JavaScript"
-      ]
-    },
-    {
-      "id": "R_kgDOP8RFUA",
-      "name": "framer-magic-hero-24",
-      "description": "Landing page for Orbitlabs version1.0",
-      "url": "https://github.com/HmbleCreator/framer-magic-hero-24",
-      "homepageUrl": "",
-      "isFork": false,
-      "isPrivate": false,
-      "languages": [
-        "JavaScript",
-        "TypeScript",
-        "CSS",
         "HTML"
       ]
     },
@@ -310,57 +227,6 @@
       ]
     },
     {
-      "id": "R_kgDOQBbcGQ",
-      "name": "SaaSquatch-Intelligence-Hub",
-      "description": "AI-powered lead scoring & prioritization tool for SaaSquatch Leads. Analyzes leads across 5 dimensions, automatically tiers A/B/C/D, and provides actionable buying signals. Built with React + Tailwind CSS.",
-      "url": "https://github.com/HmbleCreator/SaaSquatch-Intelligence-Hub",
-      "homepageUrl": "https://saa-squatch-intelligence-hub.vercel.app",
-      "isFork": false,
-      "isPrivate": false,
-      "languages": [
-        "CSS",
-        "TypeScript",
-        "JavaScript",
-        "HTML"
-      ]
-    },
-    {
-      "id": "R_kgDOOkVhrQ",
-      "name": "MathematicalUniverseExplorer",
-      "description": "Visualize 3D mathematical functions with an interactive Tkinter GUI. Powered by Matplotlib and NumPy for real-time surface rendering and custom expressions. An extended version of Desmos",
-      "url": "https://github.com/HmbleCreator/MathematicalUniverseExplorer",
-      "homepageUrl": "",
-      "isFork": false,
-      "isPrivate": false,
-      "languages": [
-        "Python"
-      ]
-    },
-    {
-      "id": "R_kgDOM70Hcw",
-      "name": "Luxury_Products_Apparel_Recommendation_Engine",
-      "description": "A content-based fashion recommender system built in Python and Jupyter Notebook. It analyzes user-preferred item features to suggest similar luxury apparel products from a curated dataset. Highlights include data preprocessing, feature extraction, and cosine similarity for personalized results.",
-      "url": "https://github.com/HmbleCreator/Luxury_Products_Apparel_Recommendation_Engine",
-      "homepageUrl": "",
-      "isFork": false,
-      "isPrivate": false,
-      "languages": [
-        "Jupyter Notebook"
-      ]
-    },
-    {
-      "id": "R_kgDOM_5mww",
-      "name": "Text-Statistics-Counter",
-      "description": "Text Statistics Counter is a Python app built with PyQt6 for real-time document analysis. It tracks word and character count, estimates pages based on user-defined settings, and offers text export. Lightweight and intuitive, it's perfect for writers and editors needing fast, customizable feedback.",
-      "url": "https://github.com/HmbleCreator/Text-Statistics-Counter",
-      "homepageUrl": "",
-      "isFork": false,
-      "isPrivate": false,
-      "languages": [
-        "Python"
-      ]
-    },
-    {
       "id": "R_kgDONUb2Sw",
       "name": "ICA",
       "description": "Intelligent Code Assistant (ICA)  A multi-language code summarizer built with Python and CustomTkinter. It analyzes class structures, functions, and imports across various languages, and generates clear natural language summaries through a clean, syntax-highlighted GUI.  Ideal for devs",
@@ -369,33 +235,6 @@
       "isFork": false,
       "isPrivate": false,
       "languages": [
-        "Python"
-      ]
-    },
-    {
-      "id": "R_kgDONUc6fg",
-      "name": "OS_Project",
-      "description": "Python-powered system utility with a sleek CustomTkinter interface. Monitor processes, analyze performance, optimize resources, and get detailed system info—all in one place. Ideal for OS enthusiasts and productivity tweakers.",
-      "url": "https://github.com/HmbleCreator/OS_Project",
-      "homepageUrl": "",
-      "isFork": false,
-      "isPrivate": false,
-      "languages": [
-        "Python"
-      ]
-    },
-    {
-      "id": "R_kgDOPBrPGA",
-      "name": "QuantumWaveFunctionSimulator",
-      "description": "An interactive, full-stack web app for visualizing quantum systems in 1D & 2D. Solves Schrödinger equations, simulates quantum dynamics, and supports custom potentials with real-time plotting—all built with FastAPI, React, and Plotly.js..",
-      "url": "https://github.com/HmbleCreator/QuantumWaveFunctionSimulator",
-      "homepageUrl": "",
-      "isFork": false,
-      "isPrivate": false,
-      "languages": [
-        "JavaScript",
-        "HTML",
-        "CSS",
         "Python"
       ]
     },
@@ -412,57 +251,6 @@
       ]
     },
     {
-      "id": "R_kgDON524RQ",
-      "name": "rag-chatbot",
-      "description": "Flask chatbot for querying uploaded PDFs via retrieval-augmented generation. Runs any GGUF model locally with llama.cpp—no external tools like Ollama or LM Studio required. Supports multi-model responses and session history.",
-      "url": "https://github.com/HmbleCreator/rag-chatbot",
-      "homepageUrl": "",
-      "isFork": false,
-      "isPrivate": false,
-      "languages": [
-        "Python",
-        "HTML"
-      ]
-    },
-    {
-      "id": "R_kgDOOZZqFw",
-      "name": "Cosmic-Observer",
-      "description": "Interactive Flask app for exploring space weather, aurora visibility, and exoplanets using real-time data from NASA and NOAA. Built with Plotly, Pandas, and Geopy.",
-      "url": "https://github.com/HmbleCreator/Cosmic-Observer",
-      "homepageUrl": "https://cosmic-observer.vercel.app",
-      "isFork": false,
-      "isPrivate": false,
-      "languages": [
-        "Python",
-        "HTML"
-      ]
-    },
-    {
-      "id": "R_kgDOPDaHVg",
-      "name": "Lunar-Surface-Feature-Classification-",
-      "description": "This project presents a comprehensive image classification pipeline designed to  analyze and classify images from the Artificial Lunar Rocky Landscape Dataset. The  goal is to improve accuracy and generalization using state-of-the-art deep learning  architectures, data augmentation techniques, and robust evaluation strategies. ",
-      "url": "https://github.com/HmbleCreator/Lunar-Surface-Feature-Classification-",
-      "homepageUrl": null,
-      "isFork": false,
-      "isPrivate": false,
-      "languages": [
-        "Jupyter Notebook"
-      ]
-    },
-    {
-      "id": "R_kgDOMbUQGg",
-      "name": "Open-Source-Licence-Wizard",
-      "description": "A Streamlit app that helps you choose the best open-source license for your project based on your preferences. Provides recommendations with key features.",
-      "url": "https://github.com/HmbleCreator/Open-Source-Licence-Wizard",
-      "homepageUrl": "https://hmblecreator-open-source-licence-wizard-main-dxfybc.streamlit.app/",
-      "isFork": false,
-      "isPrivate": false,
-      "languages": [
-        "Python",
-        "CSS"
-      ]
-    },
-    {
       "id": "R_kgDON6dgsw",
       "name": "DevFlow-Reflector",
       "description": "DevFlow Reflector is a developer productivity tool that visualizes your Git history and lets you track your coding journey through integrated journaling. It transforms raw commit logs into dynamic analytics and insights—helping you understand your work patterns and improve your workflow. Designed as a minimal MVP with future plans for Extensions.",
@@ -476,21 +264,6 @@
         "CSS",
         "HTML",
         "Shell"
-      ]
-    },
-    {
-      "id": "R_kgDONanx5w",
-      "name": "bubbles_Arcade_Game",
-      "description": "A MakeCode project",
-      "url": "https://github.com/HmbleCreator/bubbles_Arcade_Game",
-      "homepageUrl": "https://hmblecreator.github.io/bubbles_Arcade_Game/",
-      "isFork": false,
-      "isPrivate": false,
-      "languages": [
-        "Ruby",
-        "Makefile",
-        "JavaScript",
-        "TypeScript"
       ]
     }
   ],
